@@ -1,0 +1,6 @@
+1. Download XAMMP In google.
+2. Open XAMMP Control panel and then click start the apache and Mysql.
+3. Click the admin in Mysql or go in Phpmyadmin.
+4. Click create then put the database name and click create
+5. Click the Sql in the top left and then put the schema.sql
+6. Go to your external browser and type (http://localhost/Tepi/index.html) 
